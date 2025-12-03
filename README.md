@@ -26,7 +26,7 @@ The following tools run 100% client-side using HTML5, JavaScript, and WebAssembl
 
 ## 🤝 Contributing
 
-We welcome audits and improvements. If you find a security vulnerability, please report it immediately to `security@solite.in`.
+We welcome audits and improvements. If you find a security vulnerability, please report it immediately to `support@solite.in`.
 
 ---
 
