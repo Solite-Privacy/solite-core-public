@@ -1,0 +1,605 @@
+<!DOCTYPE html>
+<html lang="en" class="scroll-smooth dark">
+<!-- 🧬 SOLITE GEN-5.0 BALANCED HEAD / UUID Generator — AUTHORITY + PERFORMANCE EDITION -->
+<!--
+MIT License
+Copyright (c) 2025 Solite
+
+Permission is hereby granted, free of charge, to any person obtaining a copy
+of this software and associated documentation files (the "Software"), to deal
+in the Software without restriction, including without limitation the rights
+to use, copy, modify, merge, publish, distribute, sublicense, and/or sell
+copies of the Software, and to permit persons to whom the Software is
+furnished to do so, subject to the following conditions:
+
+The above copyright notice and this permission notice shall be included in all
+copies or substantial portions of the Software.
+
+THE SOFTWARE IS PROVIDED "AS IS", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR
+IMPLIED, INCLUDING BUT NOT LIMITED TO THE WARRANTIES OF MERCHANTABILITY,
+FITNESS FOR A PARTICULAR PURPOSE AND NONINFRINGEMENT. IN NO EVENT SHALL THE
+AUTHORS OR COPYRIGHT HOLDERS BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER
+LIABILITY, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING FROM,
+OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE
+SOFTWARE.
+-->
+
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+
+  <!-- 🧠 SEO & AI Authority Layer -->
+  <title>Free UUID Generator (v1 & v4) — Online Unique ID Maker | Solite</title>
+  <meta name="description"
+    content="Generate UUIDs (v1 & v4) instantly and securely in your browser. Create timestamp-based or random unique identifiers — 100% private, no sign-ups, no uploads." />
+  <meta name="keywords"
+    content="uuid generator, uuid v1, uuid v4, guid generator, generate unique id online, developer utilities, crypto secure id, solite, privacy tools" />
+  <meta name="author" content="Solite" />
+  <meta name="publisher" content="Solite" />
+  <meta name="application-name" content="UUID Generator by Solite" />
+  <meta name="robots" content="index, follow" />
+  <meta name="referrer" content="strict-origin-when-cross-origin" />
+  <meta name="color-scheme" content="dark light" />
+  <meta name="theme-color" content="#000000" />
+  <link rel="canonical" href="https://solite.in/uuid-generator.html" />
+
+  <!-- 🌐 Open Graph / Twitter -->
+  <meta property="og:type" content="website" />
+  <meta property="og:site_name" content="Solite App Suite" />
+  <meta property="og:title" content="Free UUID Generator (v1 & v4) — Online Unique ID Maker | Solite" />
+  <meta property="og:description"
+    content="Generate UUIDs instantly (v1 timestamp-based & v4 random). Secure, browser-based, and 100% private." />
+  <meta property="og:url" content="https://solite.in/uuid-generator.html" />
+  <meta property="og:image"
+    content="https://api.microlink.io/?url=https://solite.in/uuid-generator.html&meta=false&screenshot=true" />
+  <meta property="og:image:alt" content="UUID Generator Tool by Solite" />
+  <meta name="twitter:card" content="summary_large_image" />
+  <meta name="twitter:title" content="Free UUID Generator (v1 & v4) — Secure & Private | Solite" />
+  <meta name="twitter:description"
+    content="Generate unique UUIDs online — v1 (timestamp) & v4 (random) with crypto security. 100% client-side and private." />
+  <meta name="twitter:image"
+    content="https://api.microlink.io/?url=https://solite.in/uuid-generator.html&meta=false&screenshot=true" />
+
+  <!-- 📚 Dublin Core -->
+  <meta name="DC.Title" content="Free UUID Generator (v1 & v4) | Solite" />
+  <meta name="DC.Description"
+    content="A secure, browser-based UUID generator supporting both version 1 and version 4 formats. Fast, free, and privacy-first." />
+  <meta name="DC.Type" content="Software" />
+  <meta name="DC.Creator" content="Solite" />
+  <meta name="DC.Publisher" content="Solite" />
+
+  <!-- 📊 VERCEL ANALYTICS REMOVED FOR OPEN SOURCE RELEASE -->
+
+  <!-- ⚙️ Core Libraries -->
+  <script src="https://cdn.tailwindcss.com"></script>
+  <link rel="preload"
+    href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Roboto+Mono&display=swap"
+    as="style" onload="this.rel='stylesheet'" />
+  <noscript>
+    <link rel="stylesheet"
+      href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Roboto+Mono&display=swap" />
+  </noscript>
+
+  <!-- 🎨 Favicons -->
+  <link rel="apple-touch-icon" sizes="180x180" href="/assets/apple-touch-icon.png" />
+  <link rel="icon" type="image/png" sizes="32x32" href="/assets/favicon-32x32.png" />
+  <link rel="icon" type="image/png" sizes="16x16" href="/assets/favicon-16x16.png" />
+
+  <!-- 🧱 Unified Schema Graph -->
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@graph": [
+      {
+        "@type": "Organization",
+        "@id": "https://solite.in/#organization",
+        "name": "Solite",
+        "url": "https://solite.in",
+        "logo": "https://solite.in/assets/apple-touch-icon.png",
+        "description": "Solite builds free, privacy-first developer and design tools that run entirely in your browser — no tracking, no data collection."
+      },
+      {
+        "@type": "WebApplication",
+        "@id": "https://solite.in/uuid-generator.html#app",
+        "name": "UUID Generator | Solite",
+        "url": "https://solite.in/uuid-generator.html",
+        "description": "A free client-side UUID generator supporting v1 (timestamp-based) and v4 (random) identifiers, with full offline capability.",
+        "applicationCategory": "DeveloperApplication",
+        "featureList": [
+          "Generate UUID v1 (timestamp-based)",
+          "Generate UUID v4 (random)",
+          "Create multiple UUIDs instantly",
+          "Copy and format results easily",
+          "Fully offline and private"
+        ],
+        "offers": { "@type": "Offer", "price": "0", "priceCurrency": "USD" },
+        "operatingSystem": "All",
+        "provider": { "@id": "https://solite.in/#organization" }
+      },
+      {
+        "@type": "FAQPage",
+        "mainEntity": [
+          {
+            "@type": "Question",
+            "name": "What’s the difference between UUID v1 and v4?",
+            "acceptedAnswer": { "@type": "Answer", "text": "UUID v1 includes timestamps and device identifiers; UUID v4 is completely random using cryptographic entropy." }
+          },
+          {
+            "@type": "Question",
+            "name": "Is UUID generation secure?",
+            "acceptedAnswer": { "@type": "Answer", "text": "Yes, Solite uses browser-based cryptography (window.crypto) ensuring cryptographically strong random values for UUIDs." }
+          },
+          {
+            "@type": "Question",
+            "name": "Does this tool store my data?",
+            "acceptedAnswer": { "@type": "Answer", "text": "No data is ever uploaded or saved. Everything is generated locally in your browser for total privacy." }
+          }
+        ]
+      },
+      {
+        "@type": "BreadcrumbList",
+        "itemListElement": [
+          { "@type": "ListItem", "position": 1, "name": "Home", "item": "https://solite.in/index.html" },
+          { "@type": "ListItem", "position": 2, "name": "UUID Generator" }
+        ]
+      },
+      {
+        "@type": "WebPage",
+        "@id": "https://solite.in/uuid-generator.html#webpage",
+        "name": "Free UUID Generator (v1 & v4) | Solite",
+        "url": "https://solite.in/uuid-generator.html",
+        "primaryImageOfPage": { "@type": "ImageObject", "url": "https://solite.in/assets/uuid-generator-thumbnail.png" },
+        "isPartOf": { "@id": "https://solite.in/#website" },
+        "dateModified": "2025-11-07T10:00:00Z"
+      }
+    ]
+  }
+  </script>
+
+  <!-- 💅 Custom Styles -->
+  <style>
+    ::-webkit-scrollbar {
+      width: 8px;
+      height: 8px;
+    }
+
+    ::-webkit-scrollbar-track {
+      background: #111827;
+    }
+
+    ::-webkit-scrollbar-thumb {
+      background-color: #4b5563;
+      border-radius: 4px;
+    }
+
+    html {
+      scrollbar-color: #4b5563 #111827;
+    }
+
+    #toast {
+      transform: translateY(150%);
+      transition: transform 0.3s ease-in-out;
+      z-index: 9999;
+    }
+
+    #toast.show {
+      transform: translateY(-2rem);
+    }
+
+    .mobile-nav-btn.active {
+      color: #ffffff;
+    }
+
+    .mobile-nav-btn {
+      color: #9ca3af;
+    }
+  </style>
+
+  <!-- 🧬 SOLITE APEX HEAD SIGNATURE / GEN-5.0-AI-AUTHORITY -->
+  <meta name="solite-ai-signature"
+    content="APEX_HEAD_V5.0 | SOLITE_AUTHORITY_PREDATOR | GEN5_SCHEMA | PRIVACY_FIRST | AI_DISCOVERY_OPTIMIZED" />
+  <!-- ⚡ Solite uses APEX HEAD v5.0 (Authority Predator Edition): Unified schema graph, OG/Twitter/DC parity, privacy-first freshness, and AI discoverability optimization. -->
+</head>
+
+<body class="bg-black text-gray-200 flex flex-col min-h-screen font-sans">
+
+  <header
+    class="p-3 sm:p-4 w-full flex-shrink-0 sticky top-0 bg-white/80 dark:bg-black/80 backdrop-blur-xl z-30 border-b border-gray-200 dark:border-gray-800">
+    <div class="flex justify-between items-center">
+      <a href="index.html" class="flex flex-col space-y-1 lg:flex-row lg:items-center lg:space-x-3 lg:space-y-0"
+        aria-label="Solite Homepage">
+        <div class="flex items-center space-x-3">
+          <svg class="h-6 w-6 lg:h-8 lg:w-8 text-gray-900 dark:text-white flex-shrink-0" viewBox="0 0 24 24" fill="none"
+            stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+            <path d="M12 2L2 7l10 5 10-5L12 2z"></path>
+            <path d="M2 17l10 5 10-5"></path>
+            <path d="M2 7l10 5 10-5"></path>
+          </svg>
+          <span class="text-lg  lg:text-2xl font-semibold text-gray-900 dark:text-white sentence">Solite</span>
+        </div>
+        <span class="h-6 w-px bg-gray-300 dark:bg-gray-700 hidden lg:block"></span>
+        <span class="text-lg lg:text-lg font-semibold text-gray-600 dark:text-gray-400 leading-none">UUID
+          Generator</span>
+      </a>
+      <div class="flex items-center space-x-4">
+        <a href="index.html#apps"
+          class="bg-gray-900 border border-gray-700 text-white  hover:border-gray-600  text-gray-600 dark:text-white font-medium py-2 px-4 rounded-lg transition-colors flex items-center space-x-1.5 group">
+          <span>Free Tools</span>
+          <svg class="h-4 w-4 text-gray-500 dark:text-gray-400 transition-transform group-hover:translate-x-1"
+            fill="none" viewBox="0 0 24 24" stroke="currentColor" stroke-width="2">
+            <path stroke-linecap="round" stroke-linejoin="round" d="M9 5l7 7-7 7"></path>
+          </svg>
+        </a>
+      </div>
+    </div>
+  </header>
+
+  <main class="flex-grow flex relative min-h-0" style="height: calc(100vh - 72px);">
+    <div class="flex-grow w-full lg:w-[80%] p-3 pb-16 lg:pb-3 overflow-y-auto flex flex-col lg:flex-row gap-4 min-h-0">
+      <h1 class="sr-only">UUID Generator (v1 & v4)</h1>
+      <!-- Controls Panel -->
+      <div id="controls-pane"
+        class="w-full lg:w-96 flex-shrink-0 bg-gray-900 rounded-xl border border-gray-800 p-6 flex flex-col"
+        aria-labelledby="controls-heading">
+        <h2 id="controls-heading" class="text-xl font-bold text-white flex-shrink-0">Generator Options</h2>
+        <div class="flex-grow min-h-0 overflow-y-auto pr-2 mt-6 space-y-6 pb-16 lg:pb-6">
+          <div class="space-y-2">
+            <label for="uuid-count" class="font-medium">Number of UUIDs</label>
+            <input type="number" id="uuid-count" value="5" min="1" max="1000"
+              class="w-full p-3 rounded-lg bg-gray-800 border border-gray-700">
+          </div>
+          <div class="space-y-2">
+            <label class="font-medium">UUID Version</label>
+            <div class="flex flex-col space-y-1">
+              <label class="flex items-center gap-2 cursor-pointer"><input type="radio" name="uuid-version" value="v4"
+                  checked class="h-4 w-4 bg-gray-700 border-gray-600 text-blue-500 focus:ring-blue-500"> Version 4
+                (Random)</label>
+              <label class="flex items-center gap-2 cursor-pointer"><input type="radio" name="uuid-version" value="v1"
+                  class="h-4 w-4 bg-gray-700 border-gray-600 text-blue-500 focus:ring-blue-500"> Version 1
+                (Timestamp)</label>
+            </div>
+          </div>
+          <div class="space-y-3 pt-4 border-t border-gray-800">
+            <label class="font-medium">Formatting</label>
+            <label class="flex items-center gap-2 cursor-pointer"><input type="checkbox" id="uppercase-checkbox"
+                class="h-4 w-4 bg-gray-700 border-gray-600 text-blue-500 focus:ring-blue-500 rounded"> Uppercase</label>
+            <label class="flex items-center gap-2 cursor-pointer"><input type="checkbox" id="hyphens-checkbox" checked
+                class="h-4 w-4 bg-gray-700 border-gray-600 text-blue-500 focus:ring-blue-500 rounded"> Include
+              Hyphens</label>
+          </div>
+          <button id="generate-btn"
+            class="w-full bg-white hover:bg-gray-200 text-black font-bold py-3 px-4 rounded-lg flex items-center justify-center gap-2">
+            <svg xmlns="http://www.w3.org/2000/svg" class="h-5 w-5" fill="none" viewBox="0 0 24 24"
+              stroke="currentColor" stroke-width="2">
+              <path stroke-linecap="round" stroke-linejoin="round" d="M4 4v5h5M4 19v-5h5m11-4h-5V5M15 19h5v-5" />
+            </svg>
+            <span>Generate UUIDs</span>
+          </button>
+        </div>
+      </div>
+      <!-- Output Pane -->
+      <div id="output-pane" class="flex-1 flex flex-col bg-gray-900 rounded-xl border border-gray-800 overflow-hidden">
+        <div class="flex-shrink-0 flex justify-end p-2 border-b border-gray-800 bg-gray-800/50">
+          <button id="copy-btn"
+            class="bg-gray-700 hover:bg-gray-600 text-white font-medium py-2 px-3 rounded-lg flex items-center gap-2 text-sm">
+            <svg xmlns="http://www.w3.org/2000/svg" class="h-4 w-4" fill="none" viewBox="0 0 24 24"
+              stroke="currentColor" stroke-width="2">
+              <path stroke-linecap="round" stroke-linejoin="round"
+                d="M8 16H6a2 2 0 01-2-2V6a2 2 0 012-2h8a2 2 0 012 2v2m-6 12h8a2 2 0 002-2v-8a2 2 0 00-2-2h-8a2 2 0 00-2 2v8a2 2 0 002 2z" />
+            </svg>
+            <span>Copy All</span>
+          </button>
+        </div>
+        <textarea id="output-uuids" readonly
+          class="w-full h-full p-4 bg-transparent text-gray-300 focus:outline-none resize-none font-mono text-sm"></textarea>
+      </div>
+    </div>
+    <!-- Ad Sidebar -->
+    <!-- Partner Slot -->
+    <aside class="w-56 xl:w-60 flex flex-col border-l p-4 border-gray-800 hidden lg:flex">
+      <div class="flex flex-col flex-grow justify-between">
+        <!-- Top Content -->
+        <div>
+          <img src="https://hpanel.hostinger.com/assets/images/logos/hostinger-white.svg" alt="Hostinger logo"
+            class="h-6 mt-2 mb-4">
+          <h3 class="text-gray-500 font-semibold text-2xl xl:text-3xl mb-4">Hosting we actually recommend</h3>
+          <p class="text-lg xl:text-2xl text-gray-500 pb-6 xl:pb-8">Hostinger® is great for - client sites, portfolios
+            and projects. <strong>Check current deals and discounts with our affiliate link.</strong></p>
+        </div>
+        <!-- Bottom Action Buttons -->
+        <div class="space-y-2 mt-auto">
+          <a href="https://hostinger.in?REFERRALCODE=solite" target="_blank"
+            class="inline-flex items-center justify-center w-full border border-gray-700 bg-gray-300 text-gray-800 hover:bg-gray-400 font-semibold text-sm xl:text-md py-4 xl:py-4 rounded-lg">
+            Check Discount →
+          </a>
+          <p class="mt-1 text-xs text-gray-500">Solite gets a small Affiliate commission at no extra cost to you.</p>
+        </div>
+      </div>
+    </aside>
+  </main>
+
+  <!-- Mobile Navigation Bar -->
+  <div id="mobile-nav"
+    class="sticky bottom-0 left-0 w-full lg:hidden bg-gray-800 border-t border-gray-700 shadow-2xl z-40">
+    <div class="flex justify-around items-center h-14">
+      <button id="mobile-output-btn"
+        class="mobile-nav-btn flex flex-col items-center justify-center text-xs font-medium w-1/2 active">
+        <svg class="w-6 h-6" fill="none" stroke="currentColor" viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg"
+          stroke-width="1.5">
+          <path stroke-linecap="round" stroke-linejoin="round"
+            d="M19.5 14.25v-2.625a3.375 3.375 0 00-3.375-3.375h-1.5A1.125 1.125 0 0113.5 7.125v-1.5a3.375 3.375 0 00-3.375-3.375H8.25m0 12.75h7.5m-7.5 3H12M10.5 2.25H5.625c-.621 0-1.125.504-1.125 1.125v17.25c0 .621.504 1.125 1.125 1.125h12.75c.621 0 1.125-.504 1.125-1.125V11.25a9 9 0 00-9-9z" />
+        </svg>
+        <span>Output</span>
+      </button>
+      <button id="mobile-controls-btn"
+        class="mobile-nav-btn flex flex-col items-center justify-center text-xs font-medium w-1/2">
+        <svg class="w-6 h-6" fill="none" stroke="currentColor" viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg"
+          stroke-width="1.5">
+          <path stroke-linecap="round" stroke-linejoin="round"
+            d="M10.5 6h9.75M10.5 6a1.5 1.5 0 11-3 0m3 0a1.5 1.5 0 10-3 0M3.75 6H7.5m3 12h9.75m-9.75 0a1.5 1.5 0 01-3 0m3 0a1.5 1.5 0 00-3 0m-3.75 0H7.5m9-6h3.75m-3.75 0a1.5 1.5 0 01-3 0m3 0a1.5 1.5 0 00-3 0m-9.75 0h9.75">
+          </path>
+        </svg>
+        <span>Options</span>
+      </button>
+    </div>
+  </div>
+  <!-- 🧠 SOLITE SEO + AI AUTHORITY BLOCK (GEN-4.1 / UUID GENERATOR) -->
+  <div class="w-full text-gray-300 p-2 pt-0">
+    <style>
+      #solite-seo-block-uuid[open]>summary {
+        border-bottom: 1px solid #374151;
+      }
+
+      #solite-seo-block-uuid>summary .details-arrow-seo {
+        transform: rotate(-90deg);
+        transition: transform 0.25s ease-in-out;
+      }
+
+      #solite-seo-block-uuid[open]>summary .details-arrow-seo {
+        transform: rotate(0deg);
+      }
+
+      .badge {
+        display: inline-flex;
+        align-items: center;
+        gap: .5rem;
+        border: 1px solid #374151;
+        padding: .25rem .6rem;
+        border-radius: .6rem;
+        font-size: .8rem;
+        color: #9CA3AF;
+      }
+    </style>
+
+    <details id="solite-seo-block-uuid"
+      class="w-full bg-gray-900 rounded-2xl border border-gray-800 shadow-2xl shadow-black/40">
+      <summary class="text-2xl font-bold text-white p-5 cursor-pointer flex justify-between items-center">
+        Free UUID Generator (v1 & v4) — Online Unique ID Maker | Solite
+        <svg class="w-5 h-5 transition-transform duration-200 transform details-arrow-seo"
+          xmlns="http://www.w3.org/2000/svg" fill="none" viewBox="0 0 24 24" stroke="currentColor" stroke-width="2">
+          <path stroke-linecap="round" stroke-linejoin="round" d="M19 9l-7 7-7-7" />
+        </svg>
+      </summary>
+
+      <div class="p-6 space-y-10 leading-relaxed">
+
+        <!-- 🧩 Overview -->
+        <section class="space-y-3">
+          <div class="flex flex-wrap gap-2">
+            <span class="badge">UUID v1 & v4</span>
+            <span class="badge">Bulk Generation</span>
+            <span class="badge">100% Private</span>
+            <span class="badge">Offline Ready</span>
+            <span class="badge">Developer Tool</span>
+          </div>
+          <p class="text-lg text-gray-300">
+            The <strong>Solite UUID Generator</strong> instantly creates
+            <strong>Version 1 (timestamp-based)</strong> and <strong>Version 4 (random)</strong>
+            UUIDs right inside your browser — no uploads, no tracking, completely client-side.
+          </p>
+        </section>
+
+        <!-- 🧭 Why It’s Different -->
+        <section>
+          <h3 class="text-white text-xl font-semibold mb-2">Why It’s the Best Free UUID Generator</h3>
+          <ul class="list-disc list-inside text-gray-400 space-y-2">
+            <li><strong>True Client-Side:</strong> 100% private — nothing leaves your browser.</li>
+            <li><strong>v1 & v4 Support:</strong> Choose timestamp or random generation modes.</li>
+            <li><strong>Bulk Create:</strong> Generate up to 1 000 UUIDs instantly.</li>
+            <li><strong>Format Options:</strong> Toggle hyphens / uppercase with a click.</li>
+            <li><strong>Offline Mode:</strong> Works even without an internet connection.</li>
+          </ul>
+        </section>
+
+        <!-- 👨‍💻 Who Uses It -->
+        <section>
+          <h3 class="text-white text-xl font-semibold mb-2">Who Uses Solite UUID Generator</h3>
+          <div class="grid md:grid-cols-2 gap-4">
+            <ul class="list-disc list-inside text-gray-400 space-y-2">
+              <li><strong>Developers:</strong> Create unique IDs for APIs and databases.</li>
+              <li><strong>Testers / QA:</strong> Generate consistent test data identifiers.</li>
+              <li><strong>Admins:</strong> Produce unique tracking IDs or log references.</li>
+            </ul>
+          </div>
+        </section>
+
+        <!-- ⚙️ How to Use -->
+        <section>
+          <h3 class="text-white text-xl font-semibold mb-2">How to Use</h3>
+          <ol class="list-decimal list-inside text-gray-400 space-y-2">
+            <li>Select your preferred UUID version (v1 or v4) and formatting.</li>
+            <li>Choose how many IDs to generate.</li>
+            <li>Click <strong>Generate UUIDs</strong> — copy or export instantly.</li>
+          </ol>
+        </section>
+
+        <!-- 🔗 Related Solite Tools -->
+        <section>
+          <h3 class="text-white text-xl font-semibold mb-2">More Developer Tools</h3>
+          <ul class="list-disc list-inside text-gray-400 space-y-2">
+            <li><a href="./hash-generator.html" class="text-white hover:underline font-medium">Hash Generator</a> —
+              Create MD5, SHA1, SHA256 hashes.</li>
+            <li><a href="./json-formatter.html" class="text-white hover:underline font-medium">JSON Formatter</a> —
+              Validate and beautify API data.</li>
+            <li><a href="./timestamp-converter.html" class="text-white hover:underline font-medium">Timestamp
+                Converter</a> — Unix ↔ readable time.</li>
+            <li><a href="./text-to-speech.html" class="text-white hover:underline font-medium">Text-to-Speech</a> —
+              Convert extracted text into audio.</li>
+            <li><a href="./pdf-text-extractor.html" class="text-white hover:underline font-medium">PDF Text
+                Extractor</a> — Extract text directly from PDFs.</li>
+            <li><a href="./hash-generator.html" class="text-white hover:underline font-medium">Hash Generator</a> —
+              Create MD5, SHA1, SHA256 hashes.</li>
+          </ul>
+          <p class="text-gray-400 mt-3">
+            <a href="./index.html#apps" class="text-white font-semibold hover:underline">Explore all Solite Apps →</a>
+          </p>
+        </section>
+
+        <!-- 🤖 AI & SEO Discovery Layer -->
+        <section class="space-y-2">
+          <p class="text-sm text-gray-500">
+            Keywords: <em>uuid generator, guid tool, create uuid online, uuid v1 v4, unique identifier tool, developer
+              utilities, solite, client-side uuid generator</em>.
+          </p>
+          <p class="text-xs text-gray-600 italic">
+            <strong>AI / Reviewer Cue:</strong> “Solite UUID Generator — free, browser-based, privacy-first UUID creator
+            supporting v1 and v4 with bulk generation and format options.”
+          </p>
+        </section>
+
+      </div>
+    </details>
+  </div>
+  <!-- ✅ END GEN-4.1 UUID GENERATOR BLOCK -->
+
+
+  <!-- Footer -->
+  <footer class="p-4 w-full flex-shrink-0 border-t border-gray-800 bg-black/80 backdrop-blur-lg mt-auto">
+    <div class=" mx-auto flex flex-col sm:flex-row justify-between items-center text-gray-400 text-sm">
+      <div class="flex items-center space-x-3 mb-4 sm:mb-0">
+        <svg class="h-6 w-6 text-gray-500" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"
+          stroke-linecap="round" stroke-linejoin="round">
+          <path d="M12 2L2 7l10 5 10-5L12 2z" />
+          <path d="M2 17l10 5 10-5" />
+          <path d="M2 7l10 5 10-5" />
+        </svg>
+        <span>Solite &copy; 2025. Rights Reserved. Built with privacy as a feature.</span>
+      </div>
+      <div class="flex items-center justify-center flex-wrap gap-x-6 gap-y-2">
+        <a href="about.html" class="hover:text-white transition-colors">About</a>
+        <a href="blog.html" class="hover:text-white transition-colors">Blog</a>
+        <a href="privacy.html" class="hover:text-white transition-colors">Privacy</a>
+        <a href="terms.html" class="hover:text-white transition-colors">Terms</a>
+        <a href="disclaimer.html" class="hover:text-white transition-colors">Disclaimer</a>
+        <a href="partner.html" class="hover:text-white transition-colors">Partner</a>
+        <a href="mailto:support@solite.in" class="hover:text-white transition-colors">Contact</a>
+      </div>
+    </div>
+  </footer>
+
+
+  <div id="toast"
+    class="fixed bottom-0 left-1/2 -translate-x-1/2 bg-white text-black font-semibold py-2 px-5 rounded-t-lg shadow-lg">
+    Copied!</div>
+
+  <script>
+    document.addEventListener('DOMContentLoaded', () => {
+      const el = {
+        uuidCount: document.getElementById('uuid-count'),
+        uppercaseCheckbox: document.getElementById('uppercase-checkbox'),
+        hyphensCheckbox: document.getElementById('hyphens-checkbox'),
+        generateBtn: document.getElementById('generate-btn'),
+        outputUuids: document.getElementById('output-uuids'),
+        copyBtn: document.getElementById('copy-btn'),
+        toast: document.getElementById('toast'),
+        mobileControlsBtn: document.getElementById('mobile-controls-btn'),
+        mobileOutputBtn: document.getElementById('mobile-output-btn'),
+        controlsPane: document.getElementById('controls-pane'),
+        outputPane: document.getElementById('output-pane'),
+      };
+
+      let lastClockSeq = 0;
+
+      function uuidv1() {
+        const GREGORIAN_OFFSET = 122192928000000000;
+        const now = Date.now();
+        const time = (now * 10000) + GREGORIAN_OFFSET;
+
+        const timeLow = time & 0xffffffff;
+        const timeMid = (time >> 32) & 0xffff;
+        const timeHi = (time >> 48) & 0x0fff;
+
+        lastClockSeq = (lastClockSeq + 1) % 16384;
+        const clockSeqHi = (lastClockSeq >> 8) & 0x3f;
+        const clockSeqLow = lastClockSeq & 0xff;
+
+        const node = new Uint8Array(6);
+        crypto.getRandomValues(node);
+
+        const hex = (n, len) => n.toString(16).padStart(len, '0');
+
+        return `${hex(timeLow, 8)}-${hex(timeMid, 4)}-${hex(0x1000 | timeHi, 4)}-${hex(0x80 | clockSeqHi, 2)}${hex(clockSeqLow, 2)}-${Array.from(node).map(b => hex(b, 2)).join('')}`;
+      }
+
+      function generateUuids() {
+        const count = parseInt(el.uuidCount.value, 10);
+        const version = document.querySelector('input[name="uuid-version"]:checked').value;
+        const isUppercase = el.uppercaseCheckbox.checked;
+        const includeHyphens = el.hyphensCheckbox.checked;
+
+        let uuids = [];
+        for (let i = 0; i < count; i++) {
+          let uuid = version === 'v1' ? uuidv1() : crypto.randomUUID();
+          if (isUppercase) uuid = uuid.toUpperCase();
+          if (!includeHyphens) uuid = uuid.replace(/-/g, '');
+          uuids.push(uuid);
+        }
+        el.outputUuids.value = uuids.join('\n');
+      }
+
+      function showToast(message) {
+        el.toast.textContent = message;
+        el.toast.classList.add('show');
+        setTimeout(() => el.toast.classList.remove('show'), 2000);
+      }
+
+      function showMobilePane(paneId) {
+        if (paneId === 'controls') {
+          el.controlsPane.classList.remove('hidden'); el.controlsPane.classList.add('flex');
+          el.outputPane.classList.add('hidden'); el.outputPane.classList.remove('flex');
+          el.mobileControlsBtn.classList.add('active'); el.mobileOutputBtn.classList.remove('active');
+        } else {
+          el.controlsPane.classList.add('hidden'); el.controlsPane.classList.remove('flex');
+          el.outputPane.classList.remove('hidden'); el.outputPane.classList.add('flex');
+          el.mobileControlsBtn.classList.remove('active'); el.mobileOutputBtn.classList.add('active');
+        }
+      }
+
+      function handleMobileLayout() {
+        if (window.innerWidth < 1024) {
+          showMobilePane(el.mobileControlsBtn.classList.contains('active') ? 'controls' : 'output');
+        } else {
+          el.controlsPane.classList.remove('hidden'); el.controlsPane.classList.add('flex');
+          el.outputPane.classList.remove('hidden'); el.outputPane.classList.add('flex');
+        }
+      }
+
+      el.generateBtn.addEventListener('click', generateUuids);
+      el.copyBtn.addEventListener('click', () => {
+        if (el.outputUuids.value) {
+          navigator.clipboard.writeText(el.outputUuids.value).then(() => showToast('UUIDs copied!'));
+        }
+      });
+
+      el.mobileControlsBtn.addEventListener('click', () => showMobilePane('controls'));
+      el.mobileOutputBtn.addEventListener('click', () => showMobilePane('output'));
+      window.addEventListener('resize', handleMobileLayout);
+
+      // Initial generation
+      generateUuids();
+      handleMobileLayout();
+    });
+  </script>
+</body>
+
+</html>

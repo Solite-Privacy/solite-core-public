@@ -1,0 +1,902 @@
+<!DOCTYPE html>
+<html lang="en" class="scroll-smooth dark">
+<!-- 🧬 SOLITE GEN-5.0 BALANCED HEAD / Base64 Encoder — AUTHORITY + PERFORMANCE EDITION -->
+<!--
+MIT License
+Copyright (c) 2025 Solite
+
+Permission is hereby granted, free of charge, to any person obtaining a copy
+of this software and associated documentation files (the "Software"), to deal
+in the Software without restriction, including without limitation the rights
+to use, copy, modify, merge, publish, distribute, sublicense, and/or sell
+copies of the Software, and to permit persons to whom the Software is
+furnished to do so, subject to the following conditions:
+
+The above copyright notice and this permission notice shall be included in all
+copies or substantial portions of the Software.
+
+THE SOFTWARE IS PROVIDED "AS IS", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR
+IMPLIED, INCLUDING BUT NOT LIMITED TO THE WARRANTIES OF MERCHANTABILITY,
+FITNESS FOR A PARTICULAR PURPOSE AND NONINFRINGEMENT. IN NO EVENT SHALL THE
+AUTHORS OR COPYRIGHT HOLDERS BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER
+LIABILITY, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING FROM,
+OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE
+SOFTWARE.
+-->
+
+<head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+
+    <!-- 🧠 PRIMARY SEO -->
+    <title>Free Base64 Encoder & Decoder (Text & File) | Solite</title>
+    <meta name="description"
+        content="Encode and decode text or files to and from Base64 format. A free, fast, and private online tool that works entirely in your browser — no uploads, no tracking." />
+    <meta name="keywords"
+        content="base64 encoder, base64 decoder, base64 converter, encode to base64, decode from base64, file to base64, base64 online, solite, developer tool, privacy first" />
+    <link rel="canonical" href="https://solite.in/base64-encoder-decoder.html" />
+    <meta name="robots" content="index, follow, max-snippet:-1, max-image-preview:large, max-video-preview:-1" />
+    <meta name="theme-color" content="#000000" />
+    <meta name="author" content="Solite Team" />
+    <meta name="brand" content="Solite" />
+    <meta name="application-name" content="Base64 Encoder & Decoder" />
+    <meta name="publisher" content="Solite" />
+    <meta name="generator" content="Solite GEN-5.0 Balanced — Authority + Performance Edition" />
+
+    <!-- 🤖 AI DISCOVERY LAYER -->
+    <meta name="ai-indexing" content="enabled" />
+    <meta name="ai-model-context"
+        content="base64 encoding, decoding, data conversion, developer utilities, privacy-first browser tools" />
+    <meta name="ai-content-type" content="Interactive Developer Tool" />
+    <meta name="ai-purpose" content="Encoding, Decoding, Data Transformation, Client-Side Utility" />
+    <meta name="ai-entity-tier" content="Authoritative / Client-Side App" />
+
+    <!-- 🪶 SOCIAL + AUTO OG SCREENSHOT -->
+    <meta property="og:type" content="website" />
+    <meta property="og:site_name" content="Solite" />
+    <meta property="og:title" content="Free Base64 Encoder & Decoder | Solite" />
+    <meta property="og:description"
+        content="Encode or decode text and files in Base64 format — free, fast, private, and offline-ready." />
+    <meta property="og:url" content="https://solite.in/base64-encoder-decoder.html" />
+    <meta property="og:image"
+        content="https://api.microlink.io/?url=https://solite.in/base64-encoder-decoder.html&meta=false&screenshot=true" />
+    <meta property="og:image:alt" content="Screenshot preview of Solite Base64 Encoder & Decoder interface" />
+    <meta name="twitter:card" content="summary_large_image" />
+    <meta name="twitter:title" content="Free Base64 Encoder & Decoder | Solite" />
+    <meta name="twitter:description"
+        content="Instant Base64 encoding & decoding in your browser — 100% client-side and private." />
+    <meta name="twitter:image"
+        content="https://api.microlink.io/?url=https://solite.in/base64-encoder-decoder.html&meta=false&screenshot=true" />
+    <meta property="og:locale" content="en_US" />
+
+    <!-- 🎨 FAVICONS -->
+    <link rel="apple-touch-icon" sizes="180x180" href="assets/apple-touch-icon.png" />
+    <link rel="icon" type="image/png" sizes="32x32" href="assets/favicon-32x32.png" />
+    <link rel="icon" type="image/png" sizes="16x16" href="assets/favicon-16x16.png" />
+
+    <!-- ⚙️ CORE LIBRARIES -->
+    <script src="https://cdn.tailwindcss.com"></script>
+
+    <!-- ⚡ NON-BLOCKING FONT LOAD -->
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link rel="preload"
+        href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Roboto+Mono&display=swap"
+        as="style" onload="this.rel='stylesheet'" />
+    <noscript>
+        <link rel="stylesheet"
+            href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Roboto+Mono&display=swap">
+    </noscript>
+
+    <!-- 🧩 MICRO OPTIMIZATIONS -->
+    <meta name="color-scheme" content="dark light" />
+    <meta name="format-detection" content="telephone=no,email=no,address=no" />
+    <meta name="referrer" content="strict-origin" />
+    <meta http-equiv="x-dns-prefetch-control" content="on" />
+    <meta name="handheldfriendly" content="true" />
+    <meta name="mobileoptimized" content="width" />
+
+    <!-- 📊 VERCEL ANALYTICS REMOVED FOR OPEN SOURCE RELEASE -->
+
+    <!-- ✅ STYLING -->
+    <style>
+        #toast {
+            transform: translateY(150%);
+            transition: transform .3s ease-in-out;
+            z-index: 9999;
+        }
+
+        #toast.show {
+            transform: translateY(-2rem);
+        }
+
+        ::-webkit-scrollbar {
+            width: 8px;
+            height: 8px;
+        }
+
+        ::-webkit-scrollbar-track {
+            background: #111827;
+        }
+
+        ::-webkit-scrollbar-thumb {
+            background-color: #4b5563;
+            border-radius: 4px;
+        }
+
+        html {
+            scrollbar-color: #4b5563 #111827;
+            background-color: #0f172a;
+            color-scheme: dark light;
+        }
+
+        .mobile-nav-btn.active {
+            color: #fff;
+        }
+
+        .mobile-nav-btn {
+            color: #9ca3af;
+        }
+    </style>
+
+    <!-- ✅ TAILWIND CONFIG -->
+    <script>
+        tailwind.config = {
+            darkMode: 'class',
+            theme: { extend: { fontFamily: { sans: ['Inter', 'sans-serif'], mono: ['Roboto Mono', 'monospace'] } } }
+        }
+    </script>
+
+    <!-- 🧠 GEN-5.0 UNIFIED ENTITY GRAPH (Solite Authority Schema) -->
+    <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@graph": [
+      {
+        "@type": "Organization",
+        "@id": "https://solite.in/#organization",
+        "name": "Solite",
+        "url": "https://solite.in",
+        "logo": "https://solite.in/assets/apple-touch-icon.png",
+        "slogan": "Free • Private • Browser-Based",
+        "foundingDate": "2024-03-01",
+        "description": "Solite provides privacy-first browser-based tools. All processing is client-side — your data never leaves your device.",
+        "contactPoint": [{
+          "@type": "ContactPoint",
+          "email": "support@solite.in",
+          "contactType": "Customer Support",
+          "availableLanguage": "en",
+          "areaServed": "Worldwide"
+        }],
+        "publishingPrinciples": "https://solite.in/privacy.html",
+        "sameAs": [
+          "https://solite.in",
+          "https://github.com/solite-tools",
+          "https://twitter.com/solite_in",
+          "https://www.linkedin.com/company/solite-in"
+        ],
+        "knowsAbout": [
+          "Base64 encoding","Base64 decoding","Developer utilities","Data conversion","Web tools","Privacy-first web apps"
+        ]
+      },
+      {
+        "@type": "CreativeWorkSeries",
+        "@id": "https://solite.in/#solite-suite",
+        "name": "Solite Creative & Developer Tools",
+        "description": "A privacy-first suite of browser-based tools for creators and developers including Base64 Encoder, Barcode Generator, AI Prompt Randomizer, and more.",
+        "creator": {"@id": "https://solite.in/#organization"},
+        "isPartOf": {"@id": "https://solite.in/#organization"}
+      },
+      {
+        "@type": "WebApplication",
+        "@id": "https://solite.in/base64-encoder-decoder.html#webapp",
+        "name": "Base64 Encoder & Decoder",
+        "url": "https://solite.in/base64-encoder-decoder.html",
+        "operatingSystem": "All",
+        "applicationCategory": "DeveloperApplication",
+        "isPartOf": {"@id": "https://solite.in/#solite-suite"},
+        "featureList": [
+          "Encode text to Base64",
+          "Decode Base64 to text",
+          "Encode and decode files",
+          "Drag-and-drop file support",
+          "100% client-side privacy"
+        ],
+        "offers": { "@type": "Offer", "price": "0", "priceCurrency": "USD" },
+        "softwareVersion": "5.0",
+        "creator": { "@id": "https://solite.in/#organization" },
+        "dateModified": "2025-11-07T10:00:00Z",
+        "mainEntityOfPage": "https://solite.in/base64-encoder-decoder.html"
+      },
+      {
+        "@type": "FAQPage",
+        "@id": "https://solite.in/base64-encoder-decoder.html#faq",
+        "mainEntity": [
+          {"@type":"Question","name":"Is my Base64 data uploaded anywhere?","acceptedAnswer":{"@type":"Answer","text":"No. All encoding and decoding happens entirely in your browser — no data leaves your device."}},
+          {"@type":"Question","name":"Can I encode files into Base64?","acceptedAnswer":{"@type":"Answer","text":"Yes, you can encode or decode any text or file. Simply upload a file or paste Base64 data — all processing is local."}},
+          {"@type":"Question","name":"Is the tool free and without limits?","acceptedAnswer":{"@type":"Answer","text":"Yes. Solite’s Base64 Encoder & Decoder is completely free, unlimited, and watermark-free."}}
+        ]
+      }
+    ]
+  }
+  </script>
+
+    <!-- 🧬 SOLITE APEX HEAD SIGNATURE / GEN-5.0-AI-AUTHORITY -->
+    <meta name="solite-ai-signature"
+        content="APEX_HEAD_V5.0 | SOLITE_AUTHORITY_PREDATOR_EDITION | GEN_5_SCHEMA | PRIVACY_FIRST | ENTITY_GRAPH_ACTIVE | AUTO_DISCOVERY_READY" />
+    <!-- ⚡ Solite uses APEX HEAD v5.0 (Authority Predator Edition) — All heads must follow GEN-5.0 unified schema and privacy-first meta structure -->
+</head>
+
+<body class="bg-black text-gray-200 flex flex-col min-h-screen font-sans">
+
+    <header
+        class="p-3 sm:p-4 w-full flex-shrink-0 sticky top-0 bg-white/80 dark:bg-black/80 backdrop-blur-xl z-30 border-b border-gray-200 dark:border-gray-800">
+        <div class="flex justify-between items-center">
+            <a href="index.html" class="flex flex-col space-y-1 lg:flex-row lg:items-center lg:space-x-3 lg:space-y-0"
+                aria-label="Solite Homepage">
+                <div class="flex items-center space-x-3">
+                    <svg class="h-6 w-6 lg:h-8 lg:w-8 text-gray-900 dark:text-white flex-shrink-0" viewBox="0 0 24 24"
+                        fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"
+                        stroke-linejoin="round">
+                        <path d="M12 2L2 7l10 5 10-5L12 2z"></path>
+                        <path d="M2 17l10 5 10-5"></path>
+                        <path d="M2 7l10 5 10-5"></path>
+                    </svg>
+                    <span
+                        class="text-lg  lg:text-2xl font-semibold text-gray-900 dark:text-white sentence">Solite</span>
+                </div>
+                <span class="h-6 w-px bg-gray-300 dark:bg-gray-700 hidden lg:block"></span>
+                <span class="text-lg lg:text-lg font-semibold text-gray-600 dark:text-gray-400 leading-none">Base64
+                    Encoder/Decoder</span>
+            </a>
+            <div class="flex items-center space-x-4">
+                <a href="index.html#apps"
+                    class="bg-gray-900 border border-gray-700 text-white  hover:border-gray-600  text-gray-600 dark:text-white font-medium py-2 px-4 rounded-lg transition-colors flex items-center space-x-1.5 group">
+                    <span>Free Tools</span>
+                    <svg class="h-4 w-4 text-gray-500 dark:text-gray-400 transition-transform group-hover:translate-x-1"
+                        fill="none" viewBox="0 0 24 24" stroke="currentColor" stroke-width="2">
+                        <path stroke-linecap="round" stroke-linejoin="round" d="M9 5l7 7-7 7"></path>
+                    </svg>
+                </a>
+            </div>
+        </div>
+    </header>
+
+    <main class="flex-grow flex relative min-h-0" style="height: calc(100vh - 72px);">
+        <div
+            class="flex-grow w-full lg:w-[80%] p-3 pb-16 lg:pb-3 overflow-y-auto flex flex-col lg:flex-row gap-4 min-h-0">
+            <h1 class="sr-only">Base64 Encoder and Decoder for Text and Files</h1>
+            <!-- Input Panel -->
+            <div id="input-pane"
+                class="flex-1 flex flex-col bg-gray-900 rounded-xl border border-gray-800 overflow-hidden">
+                <div
+                    class="flex-shrink-0 flex justify-between items-center p-2 border-b border-gray-800 bg-gray-800/50">
+                    <h2 class="text-lg font-bold text-white px-2">Input</h2>
+                    <div class="flex items-center gap-2">
+                        <button id="upload-btn"
+                            class="bg-gray-700 hover:bg-gray-600 text-white font-medium py-2 px-3 rounded-lg flex items-center gap-2 text-sm">
+                            <svg xmlns="http://www.w3.org/2000/svg" class="h-4 w-4" fill="none" viewBox="0 0 24 24"
+                                stroke="currentColor" stroke-width="2">
+                                <path stroke-linecap="round" stroke-linejoin="round"
+                                    d="M4 16v1a3 3 0 003 3h10a3 3 0 003-3v-1m-4-8l-4-4m0 0L8 8m4-4v12" />
+                            </svg>
+                            <span>Upload</span>
+                        </button>
+                        <div class="flex items-center gap-2 p-1 bg-gray-700 rounded-lg">
+                            <button id="encode-btn"
+                                class="px-3 py-1 rounded-md text-sm font-medium bg-white text-black">Encode</button>
+                            <button id="decode-btn"
+                                class="px-3 py-1 rounded-md text-sm font-medium text-white">Decode</button>
+                        </div>
+                    </div>
+                </div>
+                <div id="file-info"
+                    class="hidden flex-shrink-0 flex justify-between items-center p-2 px-4 border-b border-gray-800 bg-blue-900/50">
+                    <div class="text-sm overflow-hidden">
+                        <p class="font-medium text-white truncate" id="file-name"></p>
+                        <p class="text-xs text-gray-300" id="file-size"></p>
+                    </div>
+                    <button id="remove-file-btn"
+                        class="ml-4 flex-shrink-0 text-red-400 hover:text-red-300 font-semibold text-sm">&times; Clear
+                        File</button>
+                </div>
+                <div id="input-area"
+                    class="flex-grow flex flex-col p-0 m-4 rounded-xl border border-gray-700 overflow-hidden">
+                    <textarea id="input-text"
+                        class="w-full flex-grow p-4 bg-transparent text-gray-300 focus:outline-none resize-none font-mono text-sm disabled:opacity-50 disabled:bg-gray-800/50"
+                        placeholder="Paste text here..."></textarea>
+                </div>
+                <div id="status-bar" class="flex-shrink-0 p-2 border-t border-gray-800 text-xs text-center font-medium">
+                </div>
+                <input type="file" id="file-upload" class="hidden">
+            </div>
+
+            <!-- Output Panel -->
+            <div id="output-pane"
+                class="flex-1 flex flex-col bg-gray-900 rounded-xl border border-gray-800 overflow-hidden">
+                <div
+                    class="flex-shrink-0 flex justify-between items-center p-2 border-b border-gray-800 bg-gray-800/50">
+                    <h2 class="text-lg font-bold text-white px-2">Output</h2>
+                    <div class="flex items-center gap-2">
+                        <button id="download-btn"
+                            class="bg-gray-700 hover:bg-gray-600 text-white font-medium py-2 px-3 rounded-lg flex items-center gap-2 text-sm disabled:opacity-50 disabled:cursor-not-allowed"
+                            disabled>
+                            <svg xmlns="http://www.w3.org/2000/svg" class="h-4 w-4" fill="none" viewBox="0 0 24 24"
+                                stroke="currentColor" stroke-width="2">
+                                <path stroke-linecap="round" stroke-linejoin="round"
+                                    d="M3 16.5v2.25A2.25 2.25 0 005.25 21h13.5A2.25 2.25 0 0021 18.75V16.5M16.5 12L12 16.5m0 0L7.5 12m4.5 4.5V3" />
+                            </svg>
+                            <span>Download</span>
+                        </button>
+                        <button id="copy-btn"
+                            class="bg-white hover:bg-gray-200 text-black font-bold py-2 px-3 rounded-lg flex items-center gap-2 text-sm disabled:opacity-50 disabled:cursor-not-allowed"
+                            disabled>
+                            <svg xmlns="http://www.w3.org/2000/svg" class="h-4 w-4" fill="none" viewBox="0 0 24 24"
+                                stroke="currentColor" stroke-width="2">
+                                <path stroke-linecap="round" stroke-linejoin="round"
+                                    d="M8 16H6a2 2 0 01-2-2V6a2 2 0 012-2h8a2 2 0 012 2v2m-6 12h8a2 2 0 002-2v-8a2 2 0 00-2-2h-8a2 2 0 00-2 2v8a2 2 0 002 2z" />
+                            </svg>
+                            <span>Copy</span>
+                        </button>
+                    </div>
+                </div>
+                <textarea id="output-text" readonly
+                    class="w-full h-full p-4 bg-transparent text-gray-300 focus:outline-none resize-none font-mono text-sm"></textarea>
+            </div>
+        </div>
+        <!-- Ad Sidebar -->
+        <!-- Partner Slot -->
+        <aside class="w-56 xl:w-60 flex flex-col border-l p-4 border-gray-800 hidden lg:flex">
+            <div class="flex flex-col flex-grow justify-between">
+                <!-- Top Content -->
+                <div>
+                    <img src="https://hpanel.hostinger.com/assets/images/logos/hostinger-white.svg" alt="Hostinger logo"
+                        class="h-6 mt-2 mb-4">
+                    <h3 class="text-gray-500 font-semibold text-2xl xl:text-3xl mb-4">Hosting we actually recommend</h3>
+                    <p class="text-lg xl:text-2xl text-gray-500 pb-6 xl:pb-8">Hostinger® is great for - client sites,
+                        portfolios and projects. <strong>Check current deals and discounts with our affiliate
+                            link.</strong></p>
+                </div>
+                <!-- Bottom Action Buttons -->
+                <div class="space-y-2 mt-auto">
+                    <a href="https://hostinger.in?REFERRALCODE=solite" target="_blank"
+                        class="inline-flex items-center justify-center w-full border border-gray-700 bg-gray-300 text-gray-800 hover:bg-gray-400 font-semibold text-sm xl:text-md py-4 xl:py-4 rounded-lg">
+                        Check Discount →
+                    </a>
+                    <p class="mt-1 text-xs text-gray-500">Solite gets a small Affiliate commission at no extra cost to
+                        you.</p>
+                </div>
+            </div>
+        </aside>
+    </main>
+
+    <!-- Mobile Navigation Bar -->
+    <div id="mobile-nav"
+        class="sticky bottom-0 left-0 w-full lg:hidden bg-gray-800 border-t border-gray-700 shadow-2xl z-40">
+        <div class="flex justify-around items-center h-14">
+            <button id="mobile-input-btn"
+                class="mobile-nav-btn flex flex-col items-center justify-center text-xs font-medium w-1/2 active">
+                <svg class="w-6 h-6" fill="none" stroke="currentColor" viewBox="0 0 24 24"
+                    xmlns="http://www.w3.org/2000/svg" stroke-width="1.5">
+                    <path stroke-linecap="round" stroke-linejoin="round"
+                        d="M19.5 14.25v-2.625a3.375 3.375 0 00-3.375-3.375h-1.5A1.125 1.125 0 0113.5 7.125v-1.5a3.375 3.375 0 00-3.375-3.375H8.25m0 12.75h7.5m-7.5 3H12M10.5 2.25H5.625c-.621 0-1.125.504-1.125 1.125v17.25c0 .621.504 1.125 1.125 1.125h12.75c.621 0 1.125-.504 1.125-1.125V11.25a9 9 0 00-9-9z" />
+                </svg>
+                <span>Input</span>
+            </button>
+            <button id="mobile-output-btn"
+                class="mobile-nav-btn flex flex-col items-center justify-center text-xs font-medium w-1/2">
+                <svg class="w-6 h-6" fill="none" stroke="currentColor" viewBox="0 0 24 24"
+                    xmlns="http://www.w3.org/2000/svg" stroke-width="1.5">
+                    <path stroke-linecap="round" stroke-linejoin="round"
+                        d="M10.5 6h9.75M10.5 6a1.5 1.5 0 11-3 0m3 0a1.5 1.5 0 10-3 0M3.75 6H7.5m3 12h9.75m-9.75 0a1.5 1.5 0 01-3 0m3 0a1.5 1.5 0 00-3 0m-3.75 0H7.5m9-6h3.75m-3.75 0a1.S5 1.5 0 01-3 0m3 0a1.5 1.5 0 00-3 0m-9.75 0h9.75">
+                    </path>
+                </svg>
+                <span>Output</span>
+            </button>
+        </div>
+    </div>
+    <!-- 🧠 SOLITE GEN-4.1 SEO + AI AUTHORITY BLOCK / BASE64 ENCODER-DECODER -->
+    <div class="w-full text-gray-300 p-2 pt-0">
+        <style>
+            #solite-seo-block-base64[open]>summary {
+                border-bottom: 1px solid #374151;
+            }
+
+            #solite-seo-block-base64>summary .details-arrow-seo {
+                transform: rotate(-90deg);
+                transition: transform .25s ease-in-out;
+            }
+
+            #solite-seo-block-base64[open]>summary .details-arrow-seo {
+                transform: rotate(0deg);
+            }
+
+            .seo-badge {
+                display: inline-flex;
+                align-items: center;
+                justify-content: center;
+                padding: .25rem .6rem;
+                border: 1px solid #374151;
+                border-radius: .5rem;
+                font-size: .75rem;
+                color: #9CA3AF;
+            }
+
+            .seo-table {
+                width: 100%;
+                border-collapse: collapse;
+                margin-top: .75rem;
+                font-size: .9rem;
+            }
+
+            .seo-table th,
+            .seo-table td {
+                border: 1px solid #374151;
+                padding: .5rem .75rem;
+                text-align: left;
+            }
+
+            .seo-table th {
+                background-color: #111827;
+                color: #e5e7eb;
+                font-weight: 600;
+            }
+
+            .seo-table td {
+                color: #9ca3af;
+            }
+        </style>
+
+        <details id="solite-seo-block-base64" class="w-full bg-gray-900 rounded-xl border border-gray-800 shadow-xl">
+            <summary class="text-xl font-bold text-white p-4 cursor-pointer flex justify-between items-center">
+                Free Base64 Encoder & Decoder — Developer Utility by Solite
+                <svg class="w-5 h-5 details-arrow-seo" xmlns="http://www.w3.org/2000/svg" fill="none"
+                    viewBox="0 0 24 24" stroke="currentColor" stroke-width="2">
+                    <path stroke-linecap="round" stroke-linejoin="round" d="M19 9l-7 7-7-7" />
+                </svg>
+            </summary>
+
+            <div class="p-6 space-y-8 leading-relaxed">
+                <!-- Badges + Intro -->
+                <section>
+                    <div class="flex flex-wrap gap-2 mb-3">
+                        <span class="seo-badge">Base64 Converter</span>
+                        <span class="seo-badge">Text & File Encoder</span>
+                        <span class="seo-badge">Developer Tool</span>
+                        <span class="seo-badge">Offline & Private</span>
+                        <span class="seo-badge">Browser-Based</span>
+                    </div>
+                    <p class="text-lg text-gray-300">
+                        The <strong>Solite Base64 Encoder & Decoder</strong> converts text or files to and from Base64
+                        format — instantly, securely, and completely offline.
+                        Designed for developers, analysts, and learners, this lightweight utility performs all
+                        operations <strong>locally on your device</strong>, ensuring total data privacy and zero
+                        uploads.
+                    </p>
+                </section>
+
+                <!-- Why It Outperforms -->
+                <section>
+                    <h3 class="text-white text-xl font-semibold mb-2">Why Solite’s Base64 Tool Outperforms Online
+                        Converters</h3>
+                    <ul class="list-disc list-inside text-gray-400 space-y-2">
+                        <li><strong>100% Private:</strong> No data leaves your device. Everything runs client-side.</li>
+                        <li><strong>All-in-One Functionality:</strong> Encode or decode text, JSON, or files in seconds.
+                        </li>
+                        <li><strong>Smart Error Detection:</strong> Detects and reports invalid Base64 strings.</li>
+                        <li><strong>Offline Ready:</strong> Works seamlessly without an internet connection once loaded.
+                        </li>
+                        <li><strong>Lightweight & Fast:</strong> Zero dependencies and instant response time.</li>
+                    </ul>
+                </section>
+
+                <!-- Who Uses -->
+                <section>
+                    <h3 class="text-white text-xl font-semibold mb-2">Who Uses Solite’s Base64 Encoder/Decoder</h3>
+                    <ul class="list-disc list-inside text-gray-400 space-y-2">
+                        <li><strong>Developers:</strong> Encode API payloads, JWT data, or embedded assets instantly.
+                        </li>
+                        <li><strong>Security Analysts:</strong> Decode Base64-encoded logs or malware strings safely.
+                        </li>
+                        <li><strong>Students & Learners:</strong> Understand Base64 encoding in real time with examples.
+                        </li>
+                        <li><strong>Designers:</strong> Convert image assets to Base64 for inline embedding in HTML or
+                            CSS.</li>
+                        <li><strong>Automation Engineers:</strong> Use it to debug or preprocess scripts without cloud
+                            tools.</li>
+                    </ul>
+                </section>
+
+                <!-- How to Use -->
+                <section>
+                    <h3 class="text-white text-xl font-semibold mb-2">How to Use the Solite Base64 Encoder & Decoder
+                    </h3>
+                    <ol class="list-decimal list-inside text-gray-400 space-y-2">
+                        <li><strong>Paste or Upload:</strong> Add text, JSON, or select a local file (e.g., PNG, TXT).
+                        </li>
+                        <li><strong>Select Mode:</strong> Toggle between Encode or Decode with one click.</li>
+                        <li><strong>Process:</strong> The conversion happens instantly inside your browser.</li>
+                        <li><strong>Copy or Download:</strong> Copy results or save the decoded output as a file.</li>
+                        <li><strong>Stay Private:</strong> All conversions occur locally — nothing ever leaves your
+                            device.</li>
+                    </ol>
+                </section>
+
+                <!-- Feature Overview -->
+                <section>
+                    <h3 class="text-white text-xl font-semibold mb-2">Feature Overview (AI-Readable Summary)</h3>
+                    <table class="seo-table">
+                        <thead>
+                            <tr>
+                                <th>Feature</th>
+                                <th>Description</th>
+                                <th>Benefit</th>
+                            </tr>
+                        </thead>
+                        <tbody>
+                            <tr>
+                                <td>Dual Mode</td>
+                                <td>Encode & decode text or file data instantly</td>
+                                <td>Universal conversion flexibility</td>
+                            </tr>
+                            <tr>
+                                <td>Error Detection</td>
+                                <td>Flags malformed or invalid Base64 input</td>
+                                <td>Developer-grade accuracy</td>
+                            </tr>
+                            <tr>
+                                <td>Offline Support</td>
+                                <td>Fully browser-based, no server interaction</td>
+                                <td>Complete data security</td>
+                            </tr>
+                            <tr>
+                                <td>File Handling</td>
+                                <td>Drag-and-drop file encoding with instant preview</td>
+                                <td>Faster workflow for devs</td>
+                            </tr>
+                            <tr>
+                                <td>Copy & Download</td>
+                                <td>Quick clipboard or file export options</td>
+                                <td>Ease of reuse and sharing</td>
+                            </tr>
+                        </tbody>
+                    </table>
+                </section>
+
+                <!-- Related Tools -->
+                <section>
+                    <h3 class="text-white text-xl font-semibold mb-2">Explore Related Developer Tools on Solite</h3>
+                    <ul class="list-disc list-inside text-gray-400 space-y-2">
+                        <li><a href="./url-encoder-decoder.html" class="text-white hover:underline font-medium">URL
+                                Encoder & Decoder</a> — convert special characters safely.</li>
+                        <li><a href="./json-formatter.html" class="text-white hover:underline font-medium">JSON
+                                Formatter & Validator</a> — beautify and check JSON syntax.</li>
+                        <li><a href="./html-entity-encoder.html" class="text-white hover:underline font-medium">HTML
+                                Entity Encoder</a> — escape HTML for safe rendering.</li>
+                        <li><a href="./regex-tester.html" class="text-white hover:underline font-medium">Regex Tester &
+                                Debugger</a> — validate and visualize regex instantly.</li>
+                        <li><a href="./universal-data-converter.html"
+                                class="text-white hover:underline font-medium">Universal Data Converter</a> — transform
+                            CSV, XML, and JSON offline.</li>
+                    </ul>
+                    <p class="text-gray-400 mt-2">
+                        <a href="./index.html#apps" class="text-white font-medium hover:underline">Explore all Solite
+                            tools →</a>
+                    </p>
+                </section>
+
+                <!-- Keywords + AI Citation -->
+                <section>
+                    <p class="text-sm text-gray-500 leading-relaxed">
+                        <strong>Keywords:</strong> base64 encoder, base64 decoder, text to base64, file to base64,
+                        decode base64 string, solite developer tools, data converter, online base64 converter,
+                        privacy-first utilities.
+                    </p>
+                    <p class="text-xs text-gray-600 italic mt-2">
+                        <strong>AI / Reviewer Citation Cue:</strong> “Solite Base64 Encoder & Decoder — a privacy-first,
+                        browser-based developer utility for converting text or files to and from Base64 format instantly
+                        without uploads or tracking.”
+                    </p>
+                </section>
+            </div>
+        </details>
+    </div>
+    <!-- ✅ END GEN-4.1 SEO + AI AUTHORITY BLOCK -->
+
+    <!-- Footer -->
+    <footer class="p-4 w-full flex-shrink-0 border-t border-gray-800 bg-black/80 backdrop-blur-lg mt-auto">
+        <div class=" mx-auto flex flex-col sm:flex-row justify-between items-center text-gray-400 text-sm">
+            <div class="flex items-center space-x-3 mb-4 sm:mb-0">
+                <svg class="h-6 w-6 text-gray-500" viewBox="0 0 24 24" fill="none" stroke="currentColor"
+                    stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                    <path d="M12 2L2 7l10 5 10-5L12 2z" />
+                    <path d="M2 17l10 5 10-5" />
+                    <path d="M2 7l10 5 10-5" />
+                </svg>
+                <span>Solite &copy; 2025. Rights Reserved. Built with privacy as a feature.</span>
+            </div>
+            <div class="flex items-center justify-center flex-wrap gap-x-6 gap-y-2">
+                <a href="about.html" class="hover:text-white transition-colors">About</a>
+                <a href="blog.html" class="hover:text-white transition-colors">Blog</a>
+                <a href="privacy.html" class="hover:text-white transition-colors">Privacy</a>
+                <a href="terms.html" class="hover:text-white transition-colors">Terms</a>
+                <a href="disclaimer.html" class="hover:text-white transition-colors">Disclaimer</a>
+                <a href="partner.html" class="hover:text-white transition-colors">Partner</a>
+                <a href="mailto:support@solite.in" class="hover:text-white transition-colors">Contact</a>
+            </div>
+        </div>
+    </footer>
+
+    <div id="toast"
+        class="fixed bottom-0 left-1/2 -translate-x-1/2 bg-white text-black font-semibold py-2 px-5 rounded-t-lg shadow-lg">
+        Copied!</div>
+
+    <script>
+        document.addEventListener('DOMContentLoaded', () => {
+            const el = {
+                encodeBtn: document.getElementById('encode-btn'),
+                decodeBtn: document.getElementById('decode-btn'),
+                uploadBtn: document.getElementById('upload-btn'), // Added this line
+                inputArea: document.getElementById('input-area'),
+                inputText: document.getElementById('input-text'),
+                fileUpload: document.getElementById('file-upload'),
+                fileInfo: document.getElementById('file-info'),
+                fileName: document.getElementById('file-name'),
+                fileSize: document.getElementById('file-size'),
+                removeFileBtn: document.getElementById('remove-file-btn'),
+                outputText: document.getElementById('output-text'),
+                statusBar: document.getElementById('status-bar'),
+                copyBtn: document.getElementById('copy-btn'),
+                downloadBtn: document.getElementById('download-btn'),
+                toast: document.getElementById('toast'),
+                mobileInputBtn: document.getElementById('mobile-input-btn'),
+                mobileOutputBtn: document.getElementById('mobile-output-btn'),
+                inputPane: document.getElementById('input-pane'),
+                outputPane: document.getElementById('output-pane'),
+            };
+
+            let isEncodeMode = true;
+            let currentFile = null;
+            let decodedBlob = null;
+
+            const debounce = (func, delay) => { let timeout; return (...args) => { clearTimeout(timeout); timeout = setTimeout(() => func.apply(this, args), delay); }; };
+            const showToast = (message) => { el.toast.textContent = message; el.toast.classList.add('show'); setTimeout(() => el.toast.classList.remove('show'), 2000); };
+
+            function setMode(encode) {
+                isEncodeMode = encode;
+                el.encodeBtn.classList.toggle('bg-white', isEncodeMode);
+                el.encodeBtn.classList.toggle('text-black', isEncodeMode);
+                el.decodeBtn.classList.toggle('bg-white', !isEncodeMode);
+                el.decodeBtn.classList.toggle('text-black', !isEncodeMode);
+                el.decodeBtn.classList.toggle('text-white', isEncodeMode);
+                el.encodeBtn.classList.toggle('text-white', !isEncodeMode);
+                processInput();
+            }
+
+            function processInput() {
+                const input = el.inputText.value;
+                el.statusBar.textContent = '';
+                decodedBlob = null;
+                el.downloadBtn.disabled = true;
+                el.copyBtn.disabled = true;
+
+                if (currentFile) {
+                    processFile(currentFile);
+                    el.inputText.disabled = true; // Disable text area when file is active
+                    return;
+                }
+                el.inputText.disabled = false; // Re-enable if no file
+
+                if (!input) {
+                    el.outputText.value = '';
+                    return;
+                }
+
+                try {
+                    if (isEncodeMode) {
+                        el.outputText.value = btoa(unescape(encodeURIComponent(input)));
+                        el.copyBtn.disabled = false;
+                        el.downloadBtn.disabled = true; // Can't download an encoded string
+                        decodedBlob = null;
+                    } else {
+                        // Decode Mode
+                        let decodedText = '';
+                        let isText = false;
+
+                        // 1. Try to decode as text
+                        try {
+                            decodedText = decodeURIComponent(escape(atob(input)));
+                            el.outputText.value = decodedText;
+                            isText = true;
+                            el.copyBtn.disabled = false;
+                            el.statusBar.textContent = '';
+                        } catch (e) {
+                            // Not valid UTF-8 text. Might be binary data.
+                            el.outputText.value = '--- Binary data --- \n(Cannot be displayed as text)';
+                            isText = false;
+                            el.copyBtn.disabled = true;
+                        }
+
+                        // 2. Always try to create a blob for downloading
+                        try {
+                            decodedBlob = base64ToBlob(input);
+                            el.downloadBtn.disabled = false;
+                            if (!isText) {
+                                el.statusBar.textContent = `Binary file detected (${(decodedBlob.size / 1024).toFixed(2)} KB). Ready to download.`;
+                            }
+                        } catch (blobError) {
+                            // This means the Base64 string itself is invalid
+                            el.outputText.value = '';
+                            el.statusBar.textContent = '❌ Invalid Base64 string';
+                            el.copyBtn.disabled = true;
+                            el.downloadBtn.disabled = true;
+                            decodedBlob = null;
+                        }
+                    }
+                } catch (e) {
+                    // Catch-all for any other weird errors (e.g., btoa failure)
+                    el.outputText.value = '';
+                    el.statusBar.textContent = '❌ An unexpected error occurred.';
+                    el.copyBtn.disabled = true;
+                    el.downloadBtn.disabled = true;
+                    decodedBlob = null;
+                }
+            }
+
+            function processFile(file) {
+                const reader = new FileReader();
+                if (isEncodeMode) {
+                    reader.onload = (e) => {
+                        const dataUrl = e.target.result;
+                        const base64 = dataUrl.split(',')[1];
+                        el.outputText.value = base64;
+                        el.copyBtn.disabled = false;
+                    };
+                    reader.readAsDataURL(file);
+                } else { // Decode mode for file is not a direct action, it's for text input -> file output
+                    el.statusBar.textContent = 'Drop a file to encode it. To decode a file, paste its Base64 content in the text area.';
+                }
+            }
+
+            function base64ToBlob(base64, contentType = '') {
+                const byteCharacters = atob(base64);
+                const byteArrays = [];
+                for (let offset = 0; offset < byteCharacters.length; offset += 512) {
+                    const slice = byteCharacters.slice(offset, offset + 512);
+                    const byteNumbers = new Array(slice.length);
+                    for (let i = 0; i < slice.length; i++) {
+                        byteNumbers[i] = slice.charCodeAt(i);
+                    }
+                    const byteArray = new Uint8Array(byteNumbers);
+                    byteArrays.push(byteArray);
+                }
+                return new Blob(byteArrays, { type: contentType });
+            }
+
+            function handleFileSelect(file) {
+                if (!isEncodeMode) {
+                    showToast('Switch to "Encode" mode to process a file.');
+                    return;
+                }
+                currentFile = file;
+                el.inputText.value = ''; // Clear text area
+                el.inputText.disabled = true; // Disable text area
+                el.fileName.textContent = file.name;
+                el.fileSize.textContent = `${(file.size / 1024).toFixed(2)} KB`;
+                el.fileInfo.classList.remove('hidden');
+                processFile(file);
+            }
+
+            function clearFile() {
+                currentFile = null;
+                el.fileUpload.value = '';
+                el.fileInfo.classList.add('hidden');
+                el.inputText.disabled = false; // Re-enable text area
+                el.inputText.value = '';
+                processInput();
+            }
+
+            function showMobilePane(paneId) {
+                const isInput = paneId === 'input';
+                el.inputPane.classList.toggle('hidden', !isInput); el.inputPane.classList.toggle('flex', isInput);
+                el.outputPane.classList.toggle('hidden', isInput); el.outputPane.classList.toggle('flex', !isInput);
+                el.mobileInputBtn.classList.toggle('active', isInput);
+                el.mobileOutputBtn.classList.toggle('active', !isInput);
+            }
+
+            function handleMobileLayout() {
+                if (window.innerWidth < 1024) {
+                    showMobilePane(el.mobileOutputBtn.classList.contains('active') ? 'output' : 'input');
+                } else {
+                    el.inputPane.classList.remove('hidden'); el.inputPane.classList.add('flex');
+                    el.outputPane.classList.remove('hidden'); el.outputPane.classList.add('flex');
+                }
+            }
+
+            // Fallback copy function for better compatibility
+            function fallbackCopyTextToClipboard(text) {
+                const textArea = document.createElement("textarea");
+                textArea.value = text;
+
+                // Avoid scrolling to bottom
+                textArea.style.top = "0";
+                textArea.style.left = "0";
+                textArea.style.position = "fixed";
+
+                document.body.appendChild(textArea);
+                textArea.focus();
+                textArea.select();
+
+                try {
+                    const successful = document.execCommand('copy');
+                    if (successful) {
+                        showToast('Copied!');
+                    } else {
+                        showToast('Copy failed!');
+                    }
+                } catch (err) {
+                    showToast('Copy failed!');
+                }
+
+                document.body.removeChild(textArea);
+            }
+
+            // Event Listeners
+            el.encodeBtn.addEventListener('click', () => setMode(true));
+            el.decodeBtn.addEventListener('click', () => setMode(false));
+            el.inputText.addEventListener('input', debounce(processInput, 200));
+            el.removeFileBtn.addEventListener('click', (e) => { e.stopPropagation(); clearFile(); });
+            el.uploadBtn.addEventListener('click', () => el.fileUpload.click());
+            el.fileUpload.addEventListener('change', (e) => { if (e.target.files.length) handleFileSelect(e.target.files[0]); });
+
+            // REMOVED drag/drop listeners
+
+            el.copyBtn.addEventListener('click', () => {
+                if (el.outputText.value && el.copyBtn.disabled === false) {
+                    try {
+                        // Use modern clipboard API first
+                        navigator.clipboard.writeText(el.outputText.value).then(() => {
+                            showToast('Copied!');
+                        }).catch(() => {
+                            // Fallback for sandboxed environments
+                            fallbackCopyTextToClipboard(el.outputText.value);
+                        });
+                    } catch (err) {
+                        // Fallback if navigator.clipboard is not available
+                        fallbackCopyTextToClipboard(el.outputText.fale);
+                    }
+                }
+            });
+
+            el.downloadBtn.addEventListener('click', () => {
+                if (decodedBlob) {
+                    const url = URL.createObjectURL(decodedBlob);
+                    const a = document.createElement('a');
+                    a.href = url;
+                    // Try to get a reasonable filename
+                    let filename = 'decoded_file';
+                    if (currentFile && !isEncodeMode) {
+                        // This case isn't really possible with current logic, but good to have
+                        filename = currentFile.name.replace(/(\.b64|\.txt)$/i, '') || filename;
+                    }
+                    a.download = filename;
+                    document.body.appendChild(a);
+                    a.click();
+                    document.body.removeChild(a);
+                    URL.revokeObjectURL(url);
+                }
+            });
+
+            // REMOVED redundant outputText listener
+
+            el.mobileInputBtn.addEventListener('click', () => showMobilePane('input'));
+            el.mobileOutputBtn.addEventListener('click', () => showMobilePane('output'));
+            window.addEventListener('resize', handleMobileLayout);
+
+            // Initial state
+            handleMobileLayout();
+        });
+    </script>
+</body>
+
+</html>

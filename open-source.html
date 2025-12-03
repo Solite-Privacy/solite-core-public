@@ -1,0 +1,147 @@
+<!DOCTYPE html>
+<html lang="en" class="scroll-smooth dark">
+<!-- 🧬 SOLITE OPEN CORE -->
+
+<head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+
+    <!-- 🧠 SEO CORE -->
+    <title>Solite Open Source | Auditable, Secure, Private Code</title>
+    <meta name="description"
+        content="We don't ask you to trust us blindly. Solite publishes its core logic for public audit. Check our Open Source repositories." />
+    <meta name="keywords"
+        content="open source software, auditable code, privacy tools, transparent security, solite github" />
+    <meta name="author" content="Solite Open Source" />
+    <link rel="canonical" href="https://solite.in/open-source.html" />
+    <meta name="theme-color" content="#000000" />
+
+    <!-- ⚙️ CORE LIBRARIES -->
+    <script src="https://cdn.tailwindcss.com"></script>
+
+    <!-- ⚡ FONTS -->
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+        href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800&family=Roboto+Mono:wght@400;500&display=swap"
+        rel="stylesheet" />
+
+    <script>
+        tailwind.config = {
+            darkMode: 'class',
+            theme: { extend: { fontFamily: { sans: ['Inter', 'sans-serif'], mono: ['Roboto Mono', 'monospace'] } } }
+        }
+    </script>
+</head>
+
+<body
+    class="bg-black text-gray-200 flex flex-col min-h-screen font-sans selection:bg-green-500/30 selection:text-green-200">
+
+    <!-- Header -->
+    <header
+        class="p-3 sm:p-4 w-full flex-shrink-0 sticky top-0 bg-black/80 backdrop-blur-xl z-30 border-b border-gray-800">
+        <div class="flex justify-between items-center max-w-5xl mx-auto w-full">
+            <a href="index.html" class="flex items-center space-x-3 group" aria-label="Solite Homepage">
+                <svg class="h-8 w-8 text-white group-hover:text-gray-300 transition-colors" viewBox="0 0 24 24"
+                    fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                    <path d="M12 2L2 7l10 5 10-5L12 2z" />
+                    <path d="M2 17l10 5 10-5" />
+                    <path d="M2 7l10 5 10-5" />
+                </svg>
+                <span class="text-lg lg:text-2xl font-semibold text-white tracking-tight">Solite <span
+                        class="text-green-500 font-mono text-base ml-1">Open_Core</span></span>
+            </a>
+            <div class="flex items-center space-x-4">
+                <a href="index.html" class="text-sm font-medium text-gray-400 hover:text-white transition-colors">Back
+                    to Tools</a>
+            </div>
+        </div>
+    </header>
+
+    <!-- Main Content -->
+    <main class="flex-grow flex flex-col items-center px-4 w-full pt-20 pb-24">
+
+        <div class="max-w-3xl w-full text-center">
+
+            <!-- Terminal Badge -->
+            <div
+                class="inline-flex items-center space-x-2 bg-gray-900 border border-gray-800 rounded px-3 py-1 mb-8 font-mono text-xs text-green-400">
+                <span class="w-2 h-2 bg-green-500 rounded-full animate-pulse"></span>
+                <span>public_access: granted</span>
+            </div>
+
+            <h1 class="text-5xl md:text-7xl font-extrabold text-white tracking-tight mb-8 leading-tight">
+                Open Core.<br>
+                <span class="text-transparent bg-clip-text bg-gradient-to-r from-green-400 to-emerald-600">Auditable.
+                    Secure.</span>
+            </h1>
+
+            <p class="text-xl text-gray-400 max-w-2xl mx-auto leading-relaxed mb-12">
+                We don't ask you to trust us blindly. We publish our core logic for public audit.
+                Verify our "Zero Data Transit" architecture yourself.
+            </p>
+
+            <!-- CTA -->
+            <div class="flex flex-col sm:flex-row items-center justify-center gap-6 mb-20">
+                <a href="https://github.com/Solite-Privacy" target="_blank" rel="noopener noreferrer"
+                    class="group relative inline-flex items-center justify-center px-8 py-4 font-mono text-lg font-bold text-black transition-all duration-200 bg-green-500 rounded-lg hover:bg-green-400 focus:outline-none focus:ring-2 focus:ring-offset-2 focus:ring-green-500 focus:ring-offset-black">
+                    <svg class="w-6 h-6 mr-3" fill="currentColor" viewBox="0 0 24 24" aria-hidden="true">
+                        <path fill-rule="evenodd"
+                            d="M12 2C6.477 2 2 6.484 2 12.017c0 4.425 2.865 8.18 6.839 9.504.5.092.682-.217.682-.483 0-.237-.008-.868-.013-1.703-2.782.605-3.369-1.343-3.369-1.343-.454-1.158-1.11-1.466-1.11-1.466-.908-.62.069-.608.069-.608 1.003.07 1.531 1.032 1.531 1.032.892 1.53 2.341 1.088 2.91.832.092-.647.35-1.088.636-1.338-2.22-.253-4.555-1.113-4.555-4.951 0-1.093.39-1.988 1.029-2.688-.103-.253-.446-1.272.098-2.65 0 0 .84-.27 2.75 1.026A9.564 9.564 0 0112 6.844c.85.004 1.705.115 2.504.337 1.909-1.296 2.747-1.027 2.747-1.027.546 1.379.202 2.398.1 2.651.64.7 1.028 1.595 1.028 2.688 0 3.848-2.339 4.695-4.566 4.943.359.309.678.92.678 1.855 0 1.338-.012 2.419-.012 2.747 0 .268.18.58.688.482A10.019 10.019 0 0022 12.017C22 6.484 17.522 2 12 2z"
+                            clip-rule="evenodd"></path>
+                    </svg>
+                    git clone solite-privacy
+                    <div class="absolute inset-0 rounded-lg ring-2 ring-white/20 group-hover:ring-white/40"></div>
+                </a>
+            </div>
+
+            <!-- Code Preview -->
+            <div class="w-full bg-gray-900 border border-gray-800 rounded-xl overflow-hidden text-left shadow-2xl">
+                <div class="flex items-center px-4 py-3 bg-gray-800 border-b border-gray-700">
+                    <div class="flex space-x-2">
+                        <div class="w-3 h-3 rounded-full bg-red-500"></div>
+                        <div class="w-3 h-3 rounded-full bg-yellow-500"></div>
+                        <div class="w-3 h-3 rounded-full bg-green-500"></div>
+                    </div>
+                    <div class="ml-4 text-xs text-gray-400 font-mono">solite-core/privacy-logic.js</div>
+                </div>
+                <div class="p-6 overflow-x-auto">
+                    <pre class="font-mono text-sm text-gray-300"><code><span class="text-purple-400">const</span> <span class="text-blue-400">processFile</span> = (<span class="text-orange-400">file</span>) => {
+  <span class="text-gray-500">// 🔒 SECURITY: Ensure execution is strictly client-side</span>
+  <span class="text-purple-400">if</span> (window.navigator.onLine) {
+    console.<span class="text-blue-400">log</span>(<span class="text-green-400">"Network detected. Isolating process..."</span>);
+  }
+  
+  <span class="text-purple-400">return</span> <span class="text-blue-400">new</span> Promise((resolve) => {
+    <span class="text-gray-500">// Zero Data Transit: File never leaves memory</span>
+    const reader = <span class="text-blue-400">new</span> FileReader();
+    reader.onload = (e) => resolve(e.target.result);
+    reader.readAsDataURL(file);
+  });
+};</code></pre>
+                </div>
+            </div>
+
+        </div>
+
+    </main>
+
+    <!-- Footer -->
+    <footer class="p-6 w-full flex-shrink-0 border-t border-gray-800 bg-black">
+        <div class="max-w-5xl mx-auto flex flex-col sm:flex-row justify-between items-center text-gray-500 text-sm">
+            <div class="flex items-center space-x-3 mb-4 sm:mb-0">
+                <span>&copy; 2025 Solite.</span>
+                <span class="hidden sm:inline">|</span>
+                <span>Open Source Initiative.</span>
+            </div>
+            <div class="flex items-center space-x-6">
+                <a href="index.html" class="hover:text-white transition-colors">Home</a>
+                <a href="privacy-as-a-feature.html" class="hover:text-white transition-colors">Manifesto</a>
+                <a href="mailto:opensource@solite.in" class="hover:text-white transition-colors">Contact</a>
+            </div>
+        </div>
+    </footer>
+
+</body>
+
+</html>
